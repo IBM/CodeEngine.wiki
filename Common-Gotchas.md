@@ -6,3 +6,4 @@
 
 ## Builds
 * Private git repos are only accessible via SSH keys and therefore the URL to your repo must start with `git@...`
+* If the build generates an error saying that there's an "invalid format" while trying to access the Git repository, then it could be due to your SSH key being encrypted. See [here](https://cloud.ibm.com/docs/codeengine?topic=codeengine-ts-build-gitsource-stepfail#ts-build-wrongprotocol-private) for more information about using SSH keys and about how they must not be encrypted.
